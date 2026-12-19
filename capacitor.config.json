@@ -1,0 +1,6 @@
+{
+  "appId": "fr.percors.app",
+  "appName": "Percors",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
