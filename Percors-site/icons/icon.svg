@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Percors : vache béarnaise « accornée, colletée et clarinée d'azur » qui gravit une montagne, sur l'or du Béarn -->
+  <defs>
+    <g id="cow">
+      <path d="M-112 -150 C-112 -172 -96 -180 -68 -180 L64 -182 C82 -183 96 -184 104 -180 L138 -194 C156 -198 170 -188 174 -170 L180 -134 C182 -120 172 -112 160 -114 L146 -118 C132 -122 120 -134 112 -144 L112 -98 C112 -88 104 -82 94 -82 L92 -82 L92 -4 L72 -4 L70 -82 L58 -82 L56 -6 L38 -6 L36 -82 L-54 -82 L-56 -6 L-74 -6 L-76 -84 L-84 -84 L-86 -4 L-106 -4 L-106 -96 C-112 -104 -112 -118 -112 -128 Z"/>
+      <path d="M-106 -172 C-126 -228 -70 -262 -26 -238" fill="none" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-30 -242 c-6 10 -4 26 10 30 c6 -10 4 -24 -10 -30z"/>
+      <ellipse cx="128" cy="-186" rx="14" ry="7" transform="rotate(-25 128 -186)"/>
+      <path d="M-30 -84 C-26 -66 -6 -66 -2 -84 Z"/>
+    </g>
+    <g id="horns" fill="none" stroke-linecap="round">
+      <path d="M140 -192 C126 -214 134 -236 154 -242 M154 -194 C168 -218 188 -222 202 -212"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#FCD116"/>
+  <g transform="translate(512 0) scale(-1 1)">
+    <circle cx="408" cy="104" r="38" fill="#C8102E"/>
+    <path d="M0 452 L338 166 L392 210 L424 188 L512 258 L512 512 L0 512 Z" fill="#C8102E"/>
+    <path d="M338 166 L314 186 L328 194 L340 184 L352 195 L364 186 Z" fill="#FCD116"/>
+    <g transform="translate(214 272) rotate(-40) scale(0.8)">
+      <use href="#cow" fill="#FCD116" stroke="#FCD116" stroke-width="16" stroke-linejoin="round"/>
+      <use href="#horns" stroke="#FCD116" stroke-width="20"/>
+      <use href="#cow" fill="#C8102E" stroke="#C8102E" stroke-width="0"/>
+      <use href="#horns" stroke="#1E4FA3" stroke-width="10"/>
+      <!-- collier et clarine (cloche) -->
+      <path d="M102 -184 L118 -138" stroke="#FCD116" stroke-width="18" stroke-linecap="round"/>
+      <path d="M102 -184 L118 -138" stroke="#1E4FA3" stroke-width="10" stroke-linecap="round"/>
+      <path d="M110 -134 L134 -134 L130 -110 C128 -104 116 -104 114 -110 Z" fill="#1E4FA3" stroke="#FCD116" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="150" cy="-162" r="6" fill="#FCD116"/>
+    </g>
+  </g>
+</svg>
